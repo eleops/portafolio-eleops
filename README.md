@@ -16,6 +16,25 @@ El código de esos proyectos es privado por confidencialidad. Este repositorio c
 
 En construcción.
 
+## Cómo ejecutarlo
+
+Requiere Node.js 24.
+
+```bash
+npm install
+npm run dev
+```
+
+`npm run build` genera el sitio en `dist`.
+
+## Dónde editar
+
+- `src/data/casos.ts`: los textos de cada solución. Un paso sin texto no se muestra.
+- `src/data/servicios.ts`: los servicios.
+- `src/pages` y `src/components`: las páginas y sus partes.
+- `src/estilos.css`: colores y diseño.
+- `casos/<id>/index.html`: el título y la descripción que muestra LinkedIn al compartir cada página.
+
 ## Sobre mí
 
 - **Especialidad:** React, TypeScript, Capacitor y plugins propios para iOS y Android.
