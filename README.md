@@ -12,9 +12,12 @@ Cada solución tiene su propia página y se cuenta en cinco partes:
 
 El código de esos proyectos es privado por confidencialidad. Este repositorio contiene solo el código del portafolio.
 
-## Estado
+## Sitio
 
-En construcción.
+- Español: https://eleops.github.io/portafolio-eleops/
+- English: https://eleops.github.io/portafolio-eleops/en/
+
+Cada cambio en `main` se publica solo, con `.github/workflows/desplegar.yml`.
 
 ## Cómo ejecutarlo
 
