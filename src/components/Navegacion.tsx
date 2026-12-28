@@ -10,7 +10,10 @@ export function Navegacion() {
     <>
       <div className="avance" ref={avance} aria-hidden="true" />
       <nav className="band">
-        <b>Leonel Vélez Larrea</b>
+        <a className="marca" href={urlInicio('inicio')}>
+          Leonel Vélez Larrea
+        </a>
+        <a href={urlInicio('inicio')}>Inicio</a>
         <a href={urlInicio('casos')}>Soluciones</a>
         <a href={urlInicio('experiencia')}>Experiencia</a>
         <a href={urlInicio('servicios')}>Servicios</a>

@@ -3,7 +3,7 @@ import { Experiencia } from '../components/Experiencia'
 import { LogoEleOps } from '../components/Ilustraciones'
 import { Responsabilidades } from '../components/Responsabilidades'
 import { Soluciones } from '../components/Soluciones'
-import { TelefonoQr } from '../components/TelefonoQr'
+import { Retrato } from '../components/Retrato'
 import { servicios } from '../data/servicios'
 import { useEntradas } from '../hooks/useAnimaciones'
 
@@ -17,7 +17,7 @@ export function Inicio() {
 
   return (
     <>
-      <header className="hero band">
+      <header className="hero band" id="inicio">
         <div>
           <h1>Ingeniero Frontend y de Aplicaciones Móviles Híbridas</h1>
           <p>
@@ -29,7 +29,7 @@ export function Inicio() {
             <a href="#contacto">Contactarme</a>
           </div>
         </div>
-        <TelefonoQr />
+        <Retrato />
       </header>
 
       <Soluciones />

@@ -16,7 +16,7 @@
 }
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 24px;
+  scroll-padding-top: 88px;
 }
 body {
   margin: 0;
@@ -78,7 +78,7 @@ nav.band {
   background: var(--night);
   color: var(--ivory);
 }
-nav b {
+nav .marca {
   margin-right: auto;
   font-weight: 600;
 }
@@ -285,7 +285,7 @@ svg text {
   .case svg {
     max-width: 420px;
   }
-  nav b {
+  nav .marca {
     width: 100%;
   }
 }
@@ -444,7 +444,7 @@ svg text {
 }
 .escena {
   position: sticky;
-  top: max(24px, calc(50vh - 230px));
+  top: max(96px, calc(50vh - 200px));
   height: 420px;
   background: #fff;
   border: 1px solid var(--line);
@@ -544,7 +544,7 @@ svg text {
 }
 .fija {
   position: sticky;
-  top: 32px;
+  top: 104px;
 }
 .avance {
   position: fixed;
@@ -614,6 +614,57 @@ svg text {
   inset: -4px 0 auto;
   height: 4px;
   background: var(--process);
+}
+
+/* Menú siempre a la vista, para volver al inicio desde cualquier parte. */
+nav.band {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+nav .marca {
+  color: var(--ivory);
+}
+#inicio {
+  scroll-margin-top: 200px;
+}
+.hero > .retrato {
+  position: relative;
+  align-self: end;
+  padding: 0;
+}
+.retrato svg {
+  position: absolute;
+  inset: auto 0 0;
+}
+.retrato img {
+  position: relative;
+  display: block;
+  width: 66%;
+  height: auto;
+  margin: 40px auto 0;
+  border-radius: 12px 12px 0 0;
+}
+.retrato .nodo-final {
+  position: relative;
+}
+@media (max-width: 680px) {
+  nav.band {
+    top: -44px;
+    flex-wrap: wrap;
+    gap: 0 6px;
+    justify-content: space-between;
+    padding-block: 0;
+    font-size: clamp(13px, 3.6vw, 15px);
+  }
+  nav .marca {
+    width: 100%;
+  }
+  .hero > .retrato {
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+  }
 }
 
 /* Movimiento. Todo esto se omite si la persona pidió reducir animaciones. */
