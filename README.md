@@ -29,7 +29,7 @@ npm run dev
 
 ## Dónde editar
 
-- `src/data/casos.ts`: los textos de cada solución. Un paso sin texto no se muestra.
+- `src/data/casos.ts`: los textos de cada solución.
 - `src/data/servicios.ts`: los servicios.
 - `src/pages` y `src/components`: las páginas y sus partes.
 - `src/estilos.css`: colores y diseño.

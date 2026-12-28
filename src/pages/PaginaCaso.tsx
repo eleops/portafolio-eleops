@@ -3,7 +3,6 @@ import { urlCaso, urlInicio } from '../enlaces'
 
 export function PaginaCaso({ caso, siguiente }: { caso: Caso; siguiente: Caso }) {
   const { contexto, titulo, resumen, Ilustracion, pasos } = caso
-  const visibles = pasos.filter((paso) => paso.texto)
 
   return (
     <>
@@ -22,10 +21,22 @@ export function PaginaCaso({ caso, siguiente }: { caso: Caso; siguiente: Caso })
           </p>
         </div>
         <div className="steps">
-          {visibles.map((paso) => (
+          {pasos.map((paso) => (
             <section key={paso.titulo}>
               <h2>{paso.titulo}</h2>
               <p>{paso.texto}</p>
+              {paso.puntos && (
+                <ul className="puntos">
+                  {paso.puntos.map((punto) => {
+                    const [nombre, ...resto] = punto.split(': ')
+                    return (
+                      <li key={nombre}>
+                        <b>{nombre}:</b> {resto.join(': ')}
+                      </li>
+                    )
+                  })}
+                </ul>
+              )}
             </section>
           ))}
         </div>

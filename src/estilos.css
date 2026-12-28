@@ -430,3 +430,15 @@ svg text {
 .lugar {
   color: #94a3b8;
 }
+.puntos {
+  gap: 10px;
+  margin-top: 14px;
+}
+.puntos li {
+  padding-top: 10px;
+  max-width: 62ch;
+}
+.job .detalle {
+  color: var(--night);
+  margin-top: 6px;
+}
