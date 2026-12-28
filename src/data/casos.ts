@@ -19,18 +19,20 @@ export interface Caso {
 export const casos: Caso[] = [
   {
     id: 'escaner-qr',
-    contexto: 'Technisys · iOS y Android',
-    titulo: 'Escáner QR con un plugin propio de Capacitor',
-    resumen: 'Un módulo para escanear códigos QR dentro de una app híbrida, con una pantalla hecha a medida.',
+    contexto: 'Banco Provincia (Bapro) · con Technisys / Galileo',
+    titulo: 'Interfaz de escaneo QR construida desde cero',
+    resumen: 'Un componente reutilizable para leer códigos QR en la app de Banco Provincia, con manejo de errores.',
     Ilustracion: EscanerQr,
     pasos: [
       {
         titulo: 'El problema',
-        texto: 'Una app híbrida necesitaba escanear códigos QR con una interfaz diseñada a medida.',
+        texto:
+          'La app móvil de Banco Provincia necesitaba leer códigos QR en flujos como el segundo factor de autenticación.',
       },
       {
         titulo: 'Cómo lo afronté',
-        texto: '',
+        texto:
+          'Usé un solo plugin existente, que permitía abrir un hueco en la pantalla para mostrar la cámara. Todo lo que el usuario veía alrededor había que construirlo.',
       },
       {
         titulo: 'Qué descarté',
@@ -39,11 +41,11 @@ export const casos: Caso[] = [
       {
         titulo: 'Cómo lo resolví',
         texto:
-          'Diseñé e implementé el módulo: un plugin propio de Capacitor que comunica la app con el dispositivo, y la interfaz móvil del escáner.',
+          'Desarrollé desde cero la interfaz completa del escáner, incluidos los casos en que falta el permiso de la cámara o el QR no es válido. La preparé como un componente reutilizable.',
       },
       {
         titulo: 'Resultado',
-        texto: 'Un escáner integrado en la app, con una interfaz totalmente personalizada.',
+        texto: 'Un componente reutilizable que se usó en flujos como el segundo factor de autenticación.',
       },
     ],
   },

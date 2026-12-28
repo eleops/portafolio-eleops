@@ -11,7 +11,7 @@ const trayectoria = [
 
 const tecnologias = [
   { area: 'Frontend', lista: 'React, TypeScript, JavaScript, Redux, Vite, Angular, HTML y CSS' },
-  { area: 'Móvil', lista: 'Capacitor y plugins propios, Ionic, Apache Cordova, Xcode y Android Studio' },
+  { area: 'Móvil', lista: 'Capacitor, Ionic, Apache Cordova, Xcode y Android Studio' },
   { area: 'Backend y datos', lista: '.NET Core, C#, REST APIs y SQL Server' },
   { area: 'Calidad y entrega', lista: 'Jest, pruebas y debugging nativo, Git, releases móviles y actualizaciones OTA' },
 ]

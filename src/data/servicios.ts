@@ -2,7 +2,7 @@ export const servicios = [
   { titulo: 'Definición del proyecto', texto: 'Tecnología, estructura de la app, riesgos y plan por etapas.' },
   {
     titulo: 'Desarrollo frontend e híbrido',
-    texto: 'React, TypeScript, Redux y Capacitor, con plugins propios para iOS y Android.',
+    texto: 'React, TypeScript, Redux y Capacitor para iOS y Android.',
   },
   { titulo: 'Integración con backend', texto: 'REST APIs, .NET Core y SQL Server.' },
   {

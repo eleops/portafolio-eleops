@@ -37,6 +37,6 @@ npm run dev
 
 ## Sobre mí
 
-- **Especialidad:** React, TypeScript, Capacitor y plugins propios para iOS y Android.
+- **Especialidad:** React, TypeScript y Capacitor para iOS y Android.
 - **Asesorías:** ayudo a empresas bajo mi nombre comercial, EleOps.
 - **Contacto:** [LinkedIn](https://www.linkedin.com/in/leonelvelez3141/)
