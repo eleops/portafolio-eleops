@@ -36,6 +36,7 @@ npm run dev
 - `src/pages` y `src/components`: las páginas y sus partes.
 - `src/estilos.css`: colores y diseño.
 - `casos/<slug>/index.html` y `en/solutions/<slug>/index.html`: el título y la descripción que muestra LinkedIn al compartir cada página.
+- `public/vista-previa/<idioma>/<slug>.png`: la imagen que muestra LinkedIn. Mide 1200x630 y `vite.config.ts` la enlaza con su página.
 
 ## Sobre mí
 
