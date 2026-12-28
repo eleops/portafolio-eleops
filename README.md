@@ -29,12 +29,10 @@ npm run dev
 
 ## Dónde editar
 
-- `src/data/casos.ts`: los textos de cada solución.
-- `src/data/responsabilidades.ts`: arquitectura y publicaciones.
-- `src/data/servicios.ts`: los servicios.
+- `src/i18n/es.ts` y `src/i18n/en.ts`: todos los textos, en español y en inglés. TypeScript avisa si falta uno.
 - `src/pages` y `src/components`: las páginas y sus partes.
 - `src/estilos.css`: colores y diseño.
-- `casos/<id>/index.html`: el título y la descripción que muestra LinkedIn al compartir cada página.
+- `casos/<slug>/index.html` y `en/solutions/<slug>/index.html`: el título y la descripción que muestra LinkedIn al compartir cada página.
 
 ## Sobre mí
 

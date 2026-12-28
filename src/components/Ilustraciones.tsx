@@ -1,30 +1,36 @@
+import type { ComponentType } from 'react'
+import { useTextos } from '../i18n'
+import type { CasoId } from '../i18n/tipos'
+
 // Esquemas propios. No muestran pantallas reales ni información de los clientes.
 
 export function EscanerQr() {
+  const t = useTextos().t.ilustraciones.qr
   return (
-    <svg viewBox="0 0 440 320" role="img" aria-label="Capas: interfaz en React, plugin existente e iOS y Android">
+    <svg viewBox="0 0 440 320" role="img" aria-label={t.alt}>
       <path className="ix-flota" d="M220 20l190 60-190 60L30 80z" fill="#12A594" />
       <text className="ix-flota" x="220" y="87" textAnchor="middle" fill="#0B1526" fontSize="19" fontWeight="600">
-        Interfaz propia
+        {t.interfaz}
       </text>
       <path d="M30 104l190 60 190-60v48l-190 60-190-60z" fill="#94A3B8" />
       <text x="220" y="188" textAnchor="middle" fill="#0B1526" fontSize="19" fontWeight="600">
-        Plugin
+        {t.plugin}
       </text>
       <path d="M30 176l190 60 190-60v56l-190 60-190-60z" fill="#2A3A57" />
       <text x="220" y="270" textAnchor="middle" fill="#fff" fontSize="19" fontWeight="600">
-        iOS y Android
+        {t.sistemas}
       </text>
     </svg>
   )
 }
 
 export function ActualizacionesRemotas() {
+  const t = useTextos().t.ilustraciones.ota
   return (
-    <svg viewBox="0 0 440 320" role="img" aria-label="Una versión nueva del contenido web llega a la app ya instalada">
+    <svg viewBox="0 0 440 320" role="img" aria-label={t.alt}>
       <path className="ix-nube" d="M66 128a38 38 0 0 1 8-75 52 52 0 0 1 98 6 35 35 0 0 1 4 69z" fill="#94A3B8" />
       <text className="ix-nube" x="120" y="104" textAnchor="middle" fill="#0B1526" fontSize="17" fontWeight="600">
-        Versión nueva
+        {t.version}
       </text>
       <path d="M120 146v66q0 24 24 24h86" fill="none" stroke="#12A594" strokeWidth="5" strokeLinecap="round" />
       <path
@@ -40,17 +46,17 @@ export function ActualizacionesRemotas() {
       <rect x="261" y="17" width="150" height="286" rx="22" fill="#0B1526" />
       <rect x="275" y="46" width="122" height="90" rx="10" fill="#2A3A57" />
       <text x="336" y="86" textAnchor="middle" fill="#fff" fontSize="16">
-        App
+        {t.app[0]}
       </text>
       <text x="336" y="108" textAnchor="middle" fill="#fff" fontSize="16">
-        instalada
+        {t.app[1]}
       </text>
       <rect x="275" y="190" width="122" height="92" rx="10" fill="#12A594" />
       <text x="336" y="231" textAnchor="middle" fill="#0B1526" fontSize="16" fontWeight="600">
-        Contenido
+        {t.contenido[0]}
       </text>
       <text x="336" y="253" textAnchor="middle" fill="#0B1526" fontSize="16" fontWeight="600">
-        actualizado
+        {t.contenido[1]}
       </text>
     </svg>
   )
@@ -71,22 +77,19 @@ export function LogoEleOps() {
 }
 
 export function CobranzasSinInternet() {
+  const t = useTextos().t.ilustraciones.cobranzas
   return (
-    <svg
-      viewBox="0 0 440 320"
-      role="img"
-      aria-label="El teléfono guarda los cobros y los sincroniza con la API mediante pull y push"
-    >
+    <svg viewBox="0 0 440 320" role="img" aria-label={t.alt}>
       <rect x="20" y="10" width="170" height="304" rx="28" fill="#0B1526" />
       <rect x="28" y="18" width="154" height="288" rx="22" fill="#fff" />
       <text x="44" y="58" fill="#0B1526" fontSize="17" fontWeight="600">
-        Mi cartera
+        {t.cartera}
       </text>
       <rect x="44" y="78" width="122" height="9" rx="4" fill="#CBD5E1" />
       <rect x="44" y="98" width="90" height="9" rx="4" fill="#CBD5E1" />
       <rect x="42" y="126" width="126" height="62" rx="10" fill="#12A594" />
       <text x="105" y="163" fill="#0B1526" fontSize="17" textAnchor="middle" fontWeight="600">
-        Cobro
+        {t.cobro}
       </text>
       <rect x="42" y="204" width="126" height="76" rx="10" fill="#1B2B48" />
       <text x="105" y="238" fill="#fff" fontSize="17" textAnchor="middle" fontWeight="600">
@@ -137,22 +140,23 @@ export function CobranzasSinInternet() {
 }
 
 export function PantallasAccesibles() {
+  const t = useTextos().t.ilustraciones.accesibles
   return (
-    <svg viewBox="0 0 440 320" role="img" aria-label="Un lector de pantalla enfoca el código vigente y no el vencido">
+    <svg viewBox="0 0 440 320" role="img" aria-label={t.alt}>
       <rect x="40" y="10" width="170" height="304" rx="28" fill="#0B1526" />
       <rect x="48" y="18" width="154" height="288" rx="22" fill="#fff" />
       <text x="64" y="58" fill="#0B1526" fontSize="17" fontWeight="600">
-        Tu código
+        {t.codigo}
       </text>
       <rect x="62" y="84" width="126" height="52" rx="10" fill="#E2DED5" />
       <text x="125" y="117" fill="#5B6678" fontSize="18" textAnchor="middle">
-        Vencido
+        {t.vencido}
       </text>
       <path d="M80 110h90" stroke="#5B6678" strokeWidth="3" />
       <rect x="55" y="157" width="140" height="68" rx="14" fill="none" stroke="#12A594" strokeWidth="5" />
       <rect x="62" y="164" width="126" height="54" rx="10" fill="#1B2B48" />
       <text x="125" y="198" fill="#fff" fontSize="18" textAnchor="middle" fontWeight="600">
-        Vigente
+        {t.vigente}
       </text>
       <rect x="64" y="248" width="120" height="9" rx="4" fill="#CBD5E1" />
       <rect x="64" y="268" width="84" height="9" rx="4" fill="#CBD5E1" />
@@ -167,12 +171,9 @@ export function PantallasAccesibles() {
 }
 
 export function DetectorTeclado() {
+  const t = useTextos().t.ilustraciones.teclado
   return (
-    <svg
-      viewBox="0 0 440 320"
-      role="img"
-      aria-label="Un teléfono con el teclado abierto y la barra del menú oculta, junto a uno con el teclado cerrado y la barra visible"
-    >
+    <svg viewBox="0 0 440 320" role="img" aria-label={t.alt}>
       <rect x="30" y="10" width="170" height="304" rx="28" fill="#0B1526" />
       <rect x="38" y="18" width="154" height="288" rx="22" fill="#fff" />
       <rect x="50" y="50" width="130" height="40" rx="8" fill="#fff" stroke="#12A594" strokeWidth="4" />
@@ -211,16 +212,13 @@ export function DetectorTeclado() {
 }
 
 export function PullToRefresh() {
+  const t = useTextos().t.ilustraciones.refresh
   return (
-    <svg
-      viewBox="0 0 440 320"
-      role="img"
-      aria-label="Un dedo desliza hacia abajo una lista y aparece el indicador de actualización"
-    >
+    <svg viewBox="0 0 440 320" role="img" aria-label={t.alt}>
       <rect x="135" y="10" width="170" height="304" rx="28" fill="#0B1526" />
       <rect x="143" y="18" width="154" height="288" rx="22" fill="#fff" />
       <text x="220" y="54" fill="#0B1526" fontSize="17" textAnchor="middle" fontWeight="600">
-        Transferencias
+        {t.transferencias}
       </text>
       <g className="ix-gira">
         <path d="M238 90a22 22 0 1 0 4 14" fill="none" stroke="#12A594" strokeWidth="6" strokeLinecap="round" />
@@ -257,4 +255,13 @@ export function PullToRefresh() {
       <circle cx="350" cy="78" r="20" fill="#1B2B48" />
     </svg>
   )
+}
+
+export const ilustraciones: Record<CasoId, ComponentType> = {
+  'cobranzas-sin-internet': CobranzasSinInternet,
+  'actualizaciones-remotas': ActualizacionesRemotas,
+  'pantallas-accesibles': PantallasAccesibles,
+  'escaner-qr': EscanerQr,
+  'detector-de-teclado': DetectorTeclado,
+  'pull-to-refresh': PullToRefresh,
 }

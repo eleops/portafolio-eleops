@@ -1,7 +1,11 @@
+import { useTextos } from '../i18n'
+
 export function Contacto() {
+  const { t } = useTextos()
+
   return (
     <footer className="f band" id="contacto">
-      <h2>Hablemos de tu vacante o de tu app</h2>
+      <h2>{t.contacto.titulo}</h2>
       <div className="ct">
         <a className="mail" href="mailto:leonelvelez314@gmail.com">
           leonelvelez314@gmail.com

@@ -1,6 +1,9 @@
 import foto from '../assets/leonel-velez.jpg'
+import { useTextos } from '../i18n'
 
 export function Retrato() {
+  const { t } = useTextos()
+
   return (
     <div className="retrato">
       <svg viewBox="0 0 520 560" aria-hidden="true">
@@ -11,7 +14,7 @@ export function Retrato() {
         </g>
         <circle className="nodo-final" cx="472" cy="470" r="46" fill="#12A594" />
       </svg>
-      <img src={foto} width="800" height="1000" alt="Leonel Vélez en una oficina" />
+      <img src={foto} width="800" height="1000" alt={t.portada.foto} />
     </div>
   )
 }
