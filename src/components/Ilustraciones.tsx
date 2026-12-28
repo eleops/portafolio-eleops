@@ -3,8 +3,8 @@
 export function EscanerQr() {
   return (
     <svg viewBox="0 0 440 320" role="img" aria-label="Capas: interfaz en React, plugin existente e iOS y Android">
-      <path d="M220 20l190 60-190 60L30 80z" fill="#12A594" />
-      <text x="220" y="87" textAnchor="middle" fill="#0B1526" fontSize="19" fontWeight="600">
+      <path className="ix-flota" d="M220 20l190 60-190 60L30 80z" fill="#12A594" />
+      <text className="ix-flota" x="220" y="87" textAnchor="middle" fill="#0B1526" fontSize="19" fontWeight="600">
         Interfaz propia
       </text>
       <path d="M30 104l190 60 190-60v48l-190 60-190-60z" fill="#94A3B8" />
@@ -22,12 +22,13 @@ export function EscanerQr() {
 export function ActualizacionesRemotas() {
   return (
     <svg viewBox="0 0 440 320" role="img" aria-label="Una versión nueva del contenido web llega a la app ya instalada">
-      <path d="M66 128a38 38 0 0 1 8-75 52 52 0 0 1 98 6 35 35 0 0 1 4 69z" fill="#94A3B8" />
-      <text x="120" y="104" textAnchor="middle" fill="#0B1526" fontSize="17" fontWeight="600">
+      <path className="ix-nube" d="M66 128a38 38 0 0 1 8-75 52 52 0 0 1 98 6 35 35 0 0 1 4 69z" fill="#94A3B8" />
+      <text className="ix-nube" x="120" y="104" textAnchor="middle" fill="#0B1526" fontSize="17" fontWeight="600">
         Versión nueva
       </text>
       <path d="M120 146v66q0 24 24 24h86" fill="none" stroke="#12A594" strokeWidth="5" strokeLinecap="round" />
       <path
+        className="ix-der"
         d="M220 222l16 14-16 14"
         fill="none"
         stroke="#12A594"
@@ -98,6 +99,7 @@ export function CobranzasSinInternet() {
         pull
       </text>
       <path
+        className="ix-izq"
         d="M300 122H208M222 110l-14 12 14 12"
         fill="none"
         stroke="#94A3B8"
@@ -106,6 +108,7 @@ export function CobranzasSinInternet() {
         strokeLinejoin="round"
       />
       <path
+        className="ix-der"
         d="M206 200h92M284 188l14 12-14 12"
         fill="none"
         stroke="#12A594"
@@ -155,9 +158,9 @@ export function PantallasAccesibles() {
       <rect x="64" y="268" width="84" height="9" rx="4" fill="#CBD5E1" />
       <path d="M232 150v82h24l34 30V120l-34 30z" fill="#1B2B48" transform="translate(16 0)" />
       <g fill="none" stroke="#12A594" strokeWidth="7" strokeLinecap="round">
-        <path d="M328 166q18 25 0 50" />
-        <path d="M352 146q34 45 0 90" />
-        <path d="M376 126q50 65 0 130" />
+        <path className="ix-onda" d="M328 166q18 25 0 50" />
+        <path className="ix-onda dos" d="M352 146q34 45 0 90" />
+        <path className="ix-onda tres" d="M376 126q50 65 0 130" />
       </g>
     </svg>
   )
@@ -173,21 +176,23 @@ export function DetectorTeclado() {
       <rect x="30" y="10" width="170" height="304" rx="28" fill="#0B1526" />
       <rect x="38" y="18" width="154" height="288" rx="22" fill="#fff" />
       <rect x="50" y="50" width="130" height="40" rx="8" fill="#fff" stroke="#12A594" strokeWidth="4" />
-      <path d="M66 60v20" stroke="#0B1526" strokeWidth="3" />
+      <path className="ix-cursor" d="M66 60v20" stroke="#0B1526" strokeWidth="3" />
       <rect x="50" y="110" width="100" height="9" rx="4" fill="#CBD5E1" />
-      <path d="M38 190h154v94a22 22 0 0 1-22 22H60a22 22 0 0 1-22-22z" fill="#CBD5E1" />
-      <g fill="#fff">
-        <rect x="48" y="202" width="22" height="20" rx="4" />
-        <rect x="76" y="202" width="22" height="20" rx="4" />
-        <rect x="104" y="202" width="22" height="20" rx="4" />
-        <rect x="132" y="202" width="22" height="20" rx="4" />
-        <rect x="160" y="202" width="22" height="20" rx="4" />
-        <rect x="48" y="230" width="22" height="20" rx="4" />
-        <rect x="76" y="230" width="22" height="20" rx="4" />
-        <rect x="104" y="230" width="22" height="20" rx="4" />
-        <rect x="132" y="230" width="22" height="20" rx="4" />
-        <rect x="160" y="230" width="22" height="20" rx="4" />
-        <rect x="76" y="258" width="78" height="20" rx="4" />
+      <g className="ix-teclado">
+        <path d="M38 190h154v94a22 22 0 0 1-22 22H60a22 22 0 0 1-22-22z" fill="#CBD5E1" />
+        <g fill="#fff">
+          <rect x="48" y="202" width="22" height="20" rx="4" />
+          <rect x="76" y="202" width="22" height="20" rx="4" />
+          <rect x="104" y="202" width="22" height="20" rx="4" />
+          <rect x="132" y="202" width="22" height="20" rx="4" />
+          <rect x="160" y="202" width="22" height="20" rx="4" />
+          <rect x="48" y="230" width="22" height="20" rx="4" />
+          <rect x="76" y="230" width="22" height="20" rx="4" />
+          <rect x="104" y="230" width="22" height="20" rx="4" />
+          <rect x="132" y="230" width="22" height="20" rx="4" />
+          <rect x="160" y="230" width="22" height="20" rx="4" />
+          <rect x="76" y="258" width="78" height="20" rx="4" />
+        </g>
       </g>
       <rect x="240" y="10" width="170" height="304" rx="28" fill="#0B1526" />
       <rect x="248" y="18" width="154" height="288" rx="22" fill="#fff" />
@@ -217,15 +222,17 @@ export function PullToRefresh() {
       <text x="220" y="54" fill="#0B1526" fontSize="17" textAnchor="middle" fontWeight="600">
         Transferencias
       </text>
-      <path d="M238 90a22 22 0 1 0 4 14" fill="none" stroke="#12A594" strokeWidth="6" strokeLinecap="round" />
-      <path
-        d="M242 78v15h-15"
-        fill="none"
-        stroke="#12A594"
-        strokeWidth="6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
+      <g className="ix-gira">
+        <path d="M238 90a22 22 0 1 0 4 14" fill="none" stroke="#12A594" strokeWidth="6" strokeLinecap="round" />
+        <path
+          d="M242 78v15h-15"
+          fill="none"
+          stroke="#12A594"
+          strokeWidth="6"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </g>
       <rect x="155" y="144" width="130" height="44" rx="8" fill="#F6F4EF" />
       <circle cx="175" cy="166" r="10" fill="#1B2B48" />
       <rect x="194" y="156" width="76" height="9" rx="4" fill="#CBD5E1" />
@@ -239,6 +246,7 @@ export function PullToRefresh() {
       <rect x="194" y="260" width="76" height="9" rx="4" fill="#CBD5E1" />
       <rect x="194" y="274" width="50" height="9" rx="4" fill="#CBD5E1" />
       <path
+        className="ix-baja"
         d="M350 100v120M332 202l18 18 18-18"
         fill="none"
         stroke="#94A3B8"

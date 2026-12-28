@@ -39,12 +39,12 @@ export function TelefonoQr() {
           <rect x="137" y="52" width="266" height="560" rx="32" />
         </clipPath>
       </defs>
-      <path d="M62 120V440H468" fill="none" stroke="#1B2B48" strokeWidth="30" />
+      <path className="trazo" pathLength={1} d="M62 120V440H468" fill="none" stroke="#1B2B48" strokeWidth="30" />
       <g fill="#1B2B48">
         <circle cx="62" cy="120" r="34" />
         <circle cx="62" cy="440" r="34" />
       </g>
-      <circle cx="470" cy="440" r="46" fill="#12A594" />
+      <circle className="nodo-final" cx="470" cy="440" r="46" fill="#12A594" />
       <rect x="124" y="38" width="292" height="590" rx="46" fill="#94A3B8" />
       <rect x="130" y="44" width="280" height="578" rx="40" fill="#0B1526" />
       <g clipPath="url(#k)">

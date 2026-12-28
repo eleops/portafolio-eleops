@@ -1,12 +1,14 @@
-import { useEffect } from 'react'
+import { useEffect, type CSSProperties } from 'react'
 import { Experiencia } from '../components/Experiencia'
 import { LogoEleOps } from '../components/Ilustraciones'
+import { Soluciones } from '../components/Soluciones'
 import { TelefonoQr } from '../components/TelefonoQr'
-import { casos } from '../data/casos'
 import { servicios } from '../data/servicios'
-import { urlCaso } from '../enlaces'
+import { useEntradas } from '../hooks/useAnimaciones'
 
 export function Inicio() {
+  useEntradas()
+
   // El contenido se dibuja después de cargar la página, así que el salto a un ancla se hace aquí.
   useEffect(() => {
     if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView()
@@ -29,32 +31,16 @@ export function Inicio() {
         <TelefonoQr />
       </header>
 
-      <main className="a band" id="casos">
-        <h2>Problemas que ayudé a resolver</h2>
-        <div className="cards">
-          {casos.map(({ id, contexto, titulo, resumen, Ilustracion }) => (
-            <a className="card" href={urlCaso(id)} key={id}>
-              <Ilustracion />
-              <p className="where">{contexto}</p>
-              <h3>{titulo}</h3>
-              <p>{resumen}</p>
-              <b>Ver cómo lo resolví</b>
-            </a>
-          ))}
-        </div>
-        <p className="note">
-          Las ilustraciones son esquemas propios. No muestran pantallas reales ni información de los clientes.
-        </p>
-      </main>
+      <Soluciones />
 
       <Experiencia />
 
       <section className="w band" id="servicios">
-        <h2>En qué puedo ayudar</h2>
+        <h2 data-entra>En qué puedo ayudar</h2>
         <p>Como parte de tu equipo o como asesor.</p>
         <ul className="sv">
-          {servicios.map(({ titulo, texto }) => (
-            <li key={titulo}>
+          {servicios.map(({ titulo, texto }, i) => (
+            <li key={titulo} data-entra style={{ '--i': i % 3 } as CSSProperties}>
               <h3>{titulo}</h3>
               {texto}
             </li>

@@ -1,8 +1,12 @@
+import { useRef } from 'react'
 import type { Caso } from '../data/casos'
 import { urlCaso, urlInicio } from '../enlaces'
+import { useRecorrido } from '../hooks/useAnimaciones'
 
 export function PaginaCaso({ caso, siguiente }: { caso: Caso; siguiente: Caso }) {
   const { contexto, titulo, resumen, Ilustracion, pasos } = caso
+  const recorrido = useRef<HTMLDivElement>(null)
+  useRecorrido(recorrido)
 
   return (
     <>
@@ -13,14 +17,14 @@ export function PaginaCaso({ caso, siguiente }: { caso: Caso; siguiente: Caso })
         <p>{resumen}</p>
       </header>
       <main className="a band story">
-        <div>
+        <div className="fija" data-viva>
           <Ilustracion />
           <p className="note">
             El código es privado por confidencialidad. Aquí explico el problema, mis decisiones y el resultado. La
             ilustración es un esquema propio.
           </p>
         </div>
-        <div className="steps">
+        <div className="steps ruta" ref={recorrido}>
           {pasos.map((paso) => (
             <section key={paso.titulo}>
               <h2>{paso.titulo}</h2>

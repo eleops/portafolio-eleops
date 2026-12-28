@@ -1,3 +1,6 @@
+import { useRef, type CSSProperties } from 'react'
+import { useRecorrido } from '../hooks/useAnimaciones'
+
 const trayectoria = [
   {
     titulo: 'Frontend / Mobile Developer',
@@ -14,38 +17,54 @@ const trayectoria = [
       'Construí desde cero, como único ingeniero en su etapa inicial, la app de ventas y cobranzas de Difare, y participé en su lanzamiento en tiendas.',
   },
   { titulo: 'Ingeniería en Sistemas', lugar: 'Universidad de Guayaquil', fechas: '2016 a 2022' },
-  { titulo: 'Idiomas', lugar: 'Español nativo e inglés B2', fechas: '' },
 ]
 
-const tecnologias = [
-  { area: 'Frontend', lista: 'React, TypeScript, JavaScript, Redux, Vite, Angular, HTML y CSS' },
-  { area: 'Móvil', lista: 'Capacitor, Ionic, Apache Cordova, Xcode y Android Studio' },
-  { area: 'Backend y datos', lista: '.NET Core, C#, REST APIs, SQL Server y SQLite' },
-  { area: 'Calidad y entrega', lista: 'Jest, pruebas y debugging nativo, Git, releases móviles y actualizaciones OTA' },
+const aptitudes = [
+  { area: 'Frontend', lista: ['React', 'TypeScript', 'JavaScript', 'Redux', 'Vite', 'Angular', 'HTML', 'CSS'] },
+  { area: 'Móvil', lista: ['Capacitor', 'Ionic', 'Apache Cordova', 'Xcode', 'Android Studio'] },
+  { area: 'Backend y datos', lista: ['.NET Core', 'C#', 'REST APIs', 'SQL Server', 'SQLite'] },
+  {
+    area: 'Calidad y entrega',
+    lista: ['Jest', 'Debugging nativo', 'TalkBack', 'VoiceOver', 'Git', 'Releases móviles', 'Actualizaciones OTA'],
+  },
+  { area: 'Idiomas', lista: ['Español nativo', 'Inglés B2'] },
 ]
 
 export function Experiencia() {
+  const recorrido = useRef<HTMLOListElement>(null)
+  useRecorrido(recorrido)
+
   return (
     <section className="a band" id="experiencia">
       <div className="row">
         <div>
-          <h2>Experiencia</h2>
-          {trayectoria.map(({ titulo, lugar, fechas, detalle }) => (
-            <div className="job" key={titulo}>
-              <h3>{titulo}</h3>
-              <p>{lugar}</p>
-              {fechas && <p>{fechas}</p>}
-              {detalle && <p className="detalle">{detalle}</p>}
-            </div>
-          ))}
+          <h2 data-entra>Experiencia</h2>
+          <ol className="ruta trayectoria" ref={recorrido}>
+            {trayectoria.map(({ titulo, lugar, fechas, detalle }) => (
+              <li key={titulo}>
+                <h3>{titulo}</h3>
+                <p>{lugar}</p>
+                <p>{fechas}</p>
+                {detalle && <p className="detalle">{detalle}</p>}
+              </li>
+            ))}
+          </ol>
         </div>
         <div>
-          <h2>Tecnologías</h2>
+          <h2 data-entra>Aptitudes</h2>
           <dl className="tech">
-            {tecnologias.map(({ area, lista }) => (
-              <div key={area}>
+            {aptitudes.map(({ area, lista }) => (
+              <div key={area} data-entra="grupo">
                 <dt>{area}</dt>
-                <dd>{lista}</dd>
+                <dd>
+                  <ul className="fichas">
+                    {lista.map((nombre, i) => (
+                      <li key={nombre} style={{ '--i': i } as CSSProperties}>
+                        {nombre}
+                      </li>
+                    ))}
+                  </ul>
+                </dd>
               </div>
             ))}
           </dl>
