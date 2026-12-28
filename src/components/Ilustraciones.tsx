@@ -17,7 +17,7 @@ export function EscanerQr() {
         {t.plugin}
       </text>
       <path d="M30 176l190 60 190-60v56l-190 60-190-60z" fill="#2A3A57" />
-      <text x="220" y="270" textAnchor="middle" fill="#fff" fontSize="19" fontWeight="600">
+      <text x="220" y="258" textAnchor="middle" fill="#fff" fontSize="19" fontWeight="600">
         {t.sistemas}
       </text>
     </svg>
