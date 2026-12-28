@@ -30,6 +30,7 @@ npm run dev
 ## Dónde editar
 
 - `src/data/casos.ts`: los textos de cada solución.
+- `src/data/responsabilidades.ts`: arquitectura y publicaciones.
 - `src/data/servicios.ts`: los servicios.
 - `src/pages` y `src/components`: las páginas y sus partes.
 - `src/estilos.css`: colores y diseño.

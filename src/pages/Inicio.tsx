@@ -1,6 +1,7 @@
 import { useEffect, type CSSProperties } from 'react'
 import { Experiencia } from '../components/Experiencia'
 import { LogoEleOps } from '../components/Ilustraciones'
+import { Responsabilidades } from '../components/Responsabilidades'
 import { Soluciones } from '../components/Soluciones'
 import { TelefonoQr } from '../components/TelefonoQr'
 import { servicios } from '../data/servicios'
@@ -32,6 +33,8 @@ export function Inicio() {
       </header>
 
       <Soluciones />
+
+      <Responsabilidades />
 
       <Experiencia />
 

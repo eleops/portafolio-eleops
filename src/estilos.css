@@ -596,6 +596,26 @@ svg text {
   }
 }
 
+.resp li {
+  position: relative;
+  border-top: 4px solid var(--navy);
+  padding-top: 20px;
+  color: #cbd5e1;
+}
+.resp h3 {
+  color: var(--ivory);
+  font-size: 22px;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+.resp li::before {
+  content: '';
+  position: absolute;
+  inset: -4px 0 auto;
+  height: 4px;
+  background: var(--process);
+}
+
 /* Movimiento. Todo esto se omite si la persona pidió reducir animaciones. */
 @media (prefers-reduced-motion: no-preference) {
   @view-transition {
@@ -611,6 +631,14 @@ svg text {
   [data-entra][data-visto]:not([data-entra='grupo']) {
     opacity: 1;
     translate: 0 0;
+  }
+  .resp li::before {
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    transition: transform 0.9s calc(0.25s + var(--i) * 0.2s) ease-out;
+  }
+  .resp [data-visto]::before {
+    transform: none;
   }
   [data-entra='grupo']:not([data-visto]) .fichas li {
     opacity: 0;

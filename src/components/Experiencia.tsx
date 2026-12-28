@@ -7,14 +7,14 @@ const trayectoria = [
     lugar: 'Technisys (Galileo Financial Technologies)',
     fechas: 'Octubre de 2021 a diciembre de 2026',
     detalle:
-      'Participé en la migración completa de la banca virtual de Banco Provincia de Argentina, en la web y en sus apps móviles, y en su lanzamiento en tiendas.',
+      'Participé en la migración completa de la banca virtual de Banco Provincia de Argentina, en la web y en sus apps móviles, y en su publicación en App Store y Google Play.',
   },
   {
     titulo: 'Full Stack / Mobile Developer',
     lugar: 'Integrity Solutions',
     fechas: 'Junio de 2020 a octubre de 2021',
     detalle:
-      'Construí desde cero, como único ingeniero en su etapa inicial, la app de ventas y cobranzas de Difare, y participé en su lanzamiento en tiendas.',
+      'Construí desde cero, como único ingeniero en su etapa inicial, la app de ventas y cobranzas de Difare, y participé en su publicación en App Store y Google Play.',
   },
   { titulo: 'Ingeniería en Sistemas', lugar: 'Universidad de Guayaquil', fechas: '2016 a 2022' },
 ]

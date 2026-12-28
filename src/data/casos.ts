@@ -50,7 +50,7 @@ export const casos: Caso[] = [
       {
         titulo: 'Cómo lo resolví',
         texto:
-          'Planteé la arquitectura y desarrollé un flujo completo de pantallas que funciona con o sin internet, con Redux para el estado y SQLite para los datos. La sincronización sigue la lógica de Git:',
+          'Definí la tecnología y la arquitectura, y desarrollé un flujo completo de pantallas que funciona con o sin internet, con Redux para el estado y SQLite para los datos. La sincronización sigue la lógica de Git:',
         puntos: [
           'Pull: con conexión, la app trae la cartera y los saldos desde la API.',
           'Commit: cada registro se guarda en SQLite, en el propio dispositivo.',
