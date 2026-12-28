@@ -12,9 +12,30 @@ Cada solución tiene su propia página y se cuenta en cinco partes:
 
 El código de esos proyectos es privado por confidencialidad. Este repositorio contiene solo el código del portafolio.
 
-## Estado
+## Sitio
 
-En construcción.
+- Español: https://eleops.github.io/portafolio-eleops/
+- English: https://eleops.github.io/portafolio-eleops/en/
+
+Cada cambio en `main` se publica solo, con `.github/workflows/desplegar.yml`.
+
+## Cómo ejecutarlo
+
+Requiere Node.js 24.
+
+```bash
+npm install
+npm run dev
+```
+
+`npm run build` genera el sitio en `dist`.
+
+## Dónde editar
+
+- `src/i18n/es.ts` y `src/i18n/en.ts`: todos los textos, en español y en inglés. TypeScript avisa si falta uno.
+- `src/pages` y `src/components`: las páginas y sus partes.
+- `src/estilos.css`: colores y diseño.
+- `casos/<slug>/index.html` y `en/solutions/<slug>/index.html`: el título y la descripción que muestra LinkedIn al compartir cada página.
 
 ## Sobre mí
 
